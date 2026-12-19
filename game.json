@@ -1,0 +1,26 @@
+[
+    {
+        "title": "ETERNAL WAR",
+        "genre": "ТАКТИЧЕСКАЯ СТРАТЕГИЯ • SCI-FI",
+        "short_desc": "Пошаговые сражения на Марсе, сброс капсул и развитие технологий.",
+        "desc": "Исследуйте новые технологии, стройте базу, вызывайте орбитальные капсулы с подкреплением и захватите красную планету в тактической стратегии ETERNAL WAR! Множество юнитов и исследований, LAN-игра и множество контента.",
+        "user": "catking8",
+        "repo": "eternal-war",
+        "exe": "ETERNAL WAR.exe",
+        "accent": "#e94560",
+        "preview": "ew_preview.png",
+        "screenshots": ["ew_preview.png", "ew_screen2.png", "ew_screen3.png"]
+    },
+    {
+        "title": "THE NIGHT SHIFT",
+        "genre": "ХОРРОР • КВЕСТ",
+        "short_desc": "Заметайте следы, исследуйте локации и скрывайте улики.",
+        "desc": "Побудьте в роли убийцы, убивайте жертв, комбинируйте предметы, изучайте уровни и прячьте тела.",
+        "user": "catking8",
+        "repo": "the-night-shift",
+        "exe": "The Night Shift.exe",
+        "accent": "#8e44ad",
+        "preview": "tns_preview.png",
+        "screenshots": ["tns_screenshots.png", "tns_screenshots1.png", "tns_screenshots2.png"]
+    }
+]
