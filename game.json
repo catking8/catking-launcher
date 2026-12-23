@@ -1,5 +1,5 @@
 [
-    {
+  {
     "title": "ETERNAL WAR",
     "genre": "ПОШАГОВАЯ ТАКТИКА • SCI-FI • LAN CO-OP",
     "short_desc": "Тактические бои на Марсе: орбитальные капсулы, мехи, мутанты, 22 технологии и кооператив по LAN.",
@@ -10,17 +10,31 @@
     "accent": "#e94560",
     "preview": "ew_preview.png",
     "screenshots": ["ew_preview.png", "ew_screen2.png", "ew_screen3.png"]
-    },
-    {
-        "title": "THE NIGHT SHIFT",
-        "genre": "ХОРРОР • КВЕСТ",
-        "short_desc": "Заметайте следы, исследуйте локации и скрывайте улики.",
-        "desc": "Побудьте в роли убийцы, убивайте жертв, комбинируйте предметы, изучайте уровни и прячьте тела.",
-        "user": "catking8",
-        "repo": "the-night-shift",
-        "exe": "The Night Shift.exe",
-        "accent": "#8e44ad",
-        "preview": "tns_preview.png",
-        "screenshots": ["tns_screenshots.png", "tns_screenshots1.png", "tns_screenshots2.png"]
-    }
+  },
+  {
+    "title": "THE NIGHT SHIFT",
+    "genre": "ХОРРОР • КВЕСТ",
+    "short_desc": "Заметайте следы, исследуйте локации и скрывайте улики.",
+    "desc": "Побудьте в роли убийцы, убивайте жертв, комбинируйте предметы, изучайте уровни и прячьте тела.",
+    "user": "catking8",
+    "repo": "the-night-shift",
+    "exe": "The Night Shift.exe",
+    "accent": "#8e44ad",
+    "preview": "tns_preview.png",
+    "screenshots": ["tns_screenshots.png", "tns_screenshots1.png", "tns_screenshots2.png"]
+  },
+  {
+    "title": "BLOOD AND BLOOD",
+    "genre": "ЭКШЕН • ШУТЕР",
+    "short_desc": "Жестокий командный шутер",
+    "desc": "Отстреливайте руки и ноги врагам, взрывайте их, распиливайте и всё это в 3D.",
+    "user": "catking8",
+    "repo": "blood-and-blood",
+    "exe": "Blood And Blood.exe",
+    "accent": "#c0392b",
+    "preview": "https://githubusercontent.com",
+    "screenshots": [
+      "https://githubusercontent.com"
+    ]
+  }
 ]
